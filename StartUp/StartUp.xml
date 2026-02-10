@@ -4,4 +4,5 @@
   <Process Run="true" Delay="2000" Path="C:\MuServer99B\DataServer\DataServer.exe" Parameters="" WindowStyle="Show" />
   <Process Run="true" Delay="2000" Path="C:\MuServer99B\JoinServer\JoinServer.exe" Parameters="" WindowStyle="Show" />
   <Process Run="true" Delay="2000" Path="C:\MuServer99B\GameServer\GameServer.exe" Parameters="" WindowStyle="Show" />
+  <Process Run="true" Delay="2000" Path="C:\MuServer99B\GameServer2\GameServer.exe" Parameters="" WindowStyle="Show" />
 </StartUp>

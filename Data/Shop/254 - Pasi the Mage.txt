@@ -10,6 +10,7 @@
    15,006      0           1            0             0            0           0           0           //Scroll of Ice
    15,000      0           1            0             0            0           0           0           //Scroll of Poison
    15,008      0           1            0             0            0           0           0           //Scroll of Evil Spirit
+   15,017      0           1            0             0            0           0           0           //Scroll of Ice Storm
    07,002      0           0            0             1            1           0           0           //Pad Helm
    08,002      0           0            0             1            1           0           0           //Pad Armor
    09,002      0           0            0             1            1           0           0           //Pad Pants

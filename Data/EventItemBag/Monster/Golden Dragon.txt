@@ -29,5 +29,5 @@ end
 // [00,000]    [0~13]        [0~255]      [*/N]     [*/N]     [*/N]     [*/N]     [*/N]     [*/N]
 // ItemIndex   ItemLevel     GradeCount   Option0   Option1   Option2   Option3   Option4   Option5   Comment
 // ----------------------------------------------------------------------------------------------------------
-   14,011      11            0            45        *         *         *         *         *         //Box of Luck [Level: +9~11]
+   14,011      10            0            45        *         *         *         *         *         //Box of Luck [Level: +9~11]
 end

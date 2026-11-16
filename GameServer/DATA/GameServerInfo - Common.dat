@@ -11,8 +11,8 @@ ServerName = Common
 ServerCode = 1
 ServerLock = 0
 ServerPort = 55900
-ServerVersion = 0.99.28
-ServerSerial = CMZoneServerXxXx
+ServerVersion = 0.99.29
+ServerSerial = O6MRzOkoCg69WWQe
 ServerMaxUserNumber = 50
 
 ;==================================================

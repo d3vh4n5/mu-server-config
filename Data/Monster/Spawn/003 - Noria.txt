@@ -8,6 +8,9 @@
    240            0             172         96          3
    236            0             189         126         1
 
+   236            0             168         85          3     // ElfBuffer (Data/Script/ElfBuffer.lua)
+   236            0             161         114         3     // ElfBuffer (Data/Script/ElfBuffer.lua)
+   236            0             203         128         3     // ElfBuffer (Data/Script/ElfBuffer.lua)
 end
 
 1

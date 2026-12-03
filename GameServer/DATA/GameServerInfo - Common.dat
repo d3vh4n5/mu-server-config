@@ -170,11 +170,11 @@ PetExperienceMultiplierConstA = 100
 PetExperienceRateDivisor = 10
 AddExperienceRate_AL0 = 100
 AddExperienceRate_AL1 = 120
-AddExperienceRate_AL2 = 130
+AddExperienceRate_AL2 = 200
 AddExperienceRate_AL3 = 150
 AddEventExperienceRate_AL0 = 100
 AddEventExperienceRate_AL1 = 120
-AddEventExperienceRate_AL2 = 130
+AddEventExperienceRate_AL2 = 200
 AddEventExperienceRate_AL3 = 150
 
 ;==================================================

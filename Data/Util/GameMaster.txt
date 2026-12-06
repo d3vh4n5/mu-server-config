@@ -2,8 +2,6 @@
 //                         [0~32]
 // Account     Name        GMLevel
 // -------------------------------
-   "admin"    "admin"      32
-   "admin"    "PRO_ADM"    8
-   "hans"     "Hanster"    32
    "MackAdmin" "Kingpin"   32
+   "HansAdmin" "Eva"       32
 end

@@ -271,18 +271,18 @@ CharacterDeleteMaxLevel = 220
 ; Party Settings
 ;==================================================
 PartyReconnectTime = 300
-PartyMoneyDistribute = 0
+PartyMoneyDistribute = 1
 PartyDisableKillBetweenMembers = 1
 PartyGeneralExperience1 = 100
-PartyGeneralExperience2 = 101
-PartyGeneralExperience3 = 102
-PartyGeneralExperience4 = 103
-PartyGeneralExperience5 = 104
+PartyGeneralExperience2 = 110
+PartyGeneralExperience3 = 120
+PartyGeneralExperience4 = 130
+PartyGeneralExperience5 = 140
 PartySpecialExperience1 = 100
-PartySpecialExperience2 = 102
-PartySpecialExperience3 = 103
-PartySpecialExperience4 = 104
-PartySpecialExperience5 = 105
+PartySpecialExperience2 = 120
+PartySpecialExperience3 = 130
+PartySpecialExperience4 = 140
+PartySpecialExperience5 = 150
 PartyMaxGapLevel = 130
 
 ;==================================================

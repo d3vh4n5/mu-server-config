@@ -171,11 +171,11 @@ PetExperienceRateDivisor = 10
 AddExperienceRate_AL0 = 100
 AddExperienceRate_AL1 = 120
 AddExperienceRate_AL2 = 200
-AddExperienceRate_AL3 = 150
+AddExperienceRate_AL3 = 200
 AddEventExperienceRate_AL0 = 100
 AddEventExperienceRate_AL1 = 120
 AddEventExperienceRate_AL2 = 200
-AddEventExperienceRate_AL3 = 150
+AddEventExperienceRate_AL3 = 200
 
 ;==================================================
 ; Item Drop Settings
@@ -184,7 +184,7 @@ ItemDropTime = 30        ; tiempo de refresco de drops en segundos
 ItemDropRate_AL0 = 40    ; jugadores normales
 ItemDropRate_AL1 = 50    ; nivel medio / VIP bajo
 ItemDropRate_AL2 = 60    ; VIP medio
-ItemDropRate_AL3 = 70    ; VIP alto
+ItemDropRate_AL3 = 60    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
 
 ;==================================================
 ; Money Drop Settings
@@ -193,7 +193,7 @@ MoneyDropTime = 30
 MoneyAmountDropRate_AL0 = 50    ; jugadores normales
 MoneyAmountDropRate_AL1 = 60    ; VIP bajo
 MoneyAmountDropRate_AL2 = 70    ; VIP medio
-MoneyAmountDropRate_AL3 = 80    ; VIP alto
+MoneyAmountDropRate_AL3 = 70    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
 
 ;==================================================
 ; Item Durability Settings
@@ -291,22 +291,22 @@ PartyMaxGapLevel = 130
 SoulSuccessRate_AL0 = 50
 SoulSuccessRate_AL1 = 55
 SoulSuccessRate_AL2 = 60
-SoulSuccessRate_AL3 = 75
+SoulSuccessRate_AL3 = 60
 
 LifeSuccessRate_AL0 = 50
 LifeSuccessRate_AL1 = 55
 LifeSuccessRate_AL2 = 60
-LifeSuccessRate_AL3 = 75
+LifeSuccessRate_AL3 = 60
 
 AddLuckSuccessRate1_AL0 = 25
 AddLuckSuccessRate1_AL1 = 30
 AddLuckSuccessRate1_AL2 = 35
-AddLuckSuccessRate1_AL3 = 40
+AddLuckSuccessRate1_AL3 = 35
 
 AddLuckSuccessRate2_AL0 = 20
 AddLuckSuccessRate2_AL1 = 25
 AddLuckSuccessRate2_AL2 = 30
-AddLuckSuccessRate2_AL3 = 35
+AddLuckSuccessRate2_AL3 = 30
 
 ;==================================================
 ; Fruit Settings

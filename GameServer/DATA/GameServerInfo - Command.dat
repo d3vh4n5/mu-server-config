@@ -11,7 +11,7 @@ CommandPKClearType = 0
 CommandPKClearMoney_AL0 = 5000000   ; No VIP
 CommandPKClearMoney_AL1 = 3000000
 CommandPKClearMoney_AL2 = 1500000
-CommandPKClearMoney_AL3 = 500000    ; VIP alto
+CommandPKClearMoney_AL3 = 1500000    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
 
 ;==================================================
 ; Add Point Command Settings
@@ -35,7 +35,7 @@ CommandChangeLimit_AL3 = 0
 CommandWareNumber_AL0 = 0
 CommandWareNumber_AL1 = 0
 CommandWareNumber_AL2 = 0
-CommandWareNumber_AL3 = 1
+CommandWareNumber_AL3 = 0
 
 ;==================================================
 ; Reset Command Settings
@@ -73,11 +73,11 @@ CommandResetClearParty_AL3 = 1
 CommandResetLevel_AL0 = 400
 CommandResetLevel_AL1 = 390
 CommandResetLevel_AL2 = 370
-CommandResetLevel_AL3 = 350
+CommandResetLevel_AL3 = 370
 CommandResetMoney_AL0 = 5000000
 CommandResetMoney_AL1 = 4000000
 CommandResetMoney_AL2 = 3000000
-CommandResetMoney_AL3 = 1000000
+CommandResetMoney_AL3 = 3000000
 CommandResetCount_AL0 = 1
 CommandResetCount_AL1 = 1
 CommandResetCount_AL2 = 1

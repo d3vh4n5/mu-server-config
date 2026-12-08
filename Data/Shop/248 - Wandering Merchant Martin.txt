@@ -34,7 +34,6 @@
    04,015      2           255            0             0            0           0           0           //Arrow
    13,029      0           1            0             0            0           0           0           //Armor of Guardsman
    14,010      0           1            0             0            0           0           0           //Town Portal Scroll
-   00,031      0           1            1             1            0           0           1           //Rune Blade
    07,016      7           0            0             1            1           0           0           //Bronze Helm
    08,016      7           0            0             1            1           0           0           //Bronze Armor
    09,016      7           0            0             1            1           0           0           //Bronze Pants

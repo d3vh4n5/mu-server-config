@@ -89,10 +89,10 @@ GreaterCriticalDamageTimeConstB = 10
 ;==================================================
 ; Infinity Arrow Skill Settings
 ;==================================================
-InfinityArrowSwitch_AL0 = 0
-InfinityArrowSwitch_AL1 = 0
-InfinityArrowSwitch_AL2 = 0
-InfinityArrowSwitch_AL3 = 0
+InfinityArrowSwitch_AL0 = 1
+InfinityArrowSwitch_AL1 = 1
+InfinityArrowSwitch_AL2 = 1
+InfinityArrowSwitch_AL3 = 1
 
 ;==================================================
 ; Magic Damage Immunity Skill Settings

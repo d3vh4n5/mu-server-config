@@ -36,5 +36,4 @@
    13,007      1           1            0             0            0           0           0           //Contract (Summon)
    14,010      0           1            0             0            0           0           0           //Town Portal Scroll
    13,029      0           1            0             0            0           0           0           //Armor of Guardsman
-   12,003      0           1            0             0            0           0           0           //Wings of Spirits
 end

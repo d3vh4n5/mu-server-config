@@ -19,7 +19,7 @@ MGDamageRatePvP = 100
 DLDamageRatePvP = 100
 DWDamageRatePvM = 100
 DKDamageRatePvM = 100
-FEDamageRatePvM = 100
+FEDamageRatePvM = 200
 MGDamageRatePvM = 100
 DLDamageRatePvM = 100
 

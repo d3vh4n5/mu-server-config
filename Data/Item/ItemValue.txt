@@ -65,7 +65,7 @@
    14,019      3           *           120000         //Devil's Invitation 3
    14,019      4           *           180000         //Devil's Invitation 4
    14,020      *           *           900            //Remedy of Love
-   14,021      0           *           9000           //Rena
+   14,021      0           *           1000000000     //Rena
    14,021      3           *           3900           //Mark of Lord
    14,022      *           *           36000000       //Jewel of Creation
    14,023      *           *           9000           //Scroll of the Emperor

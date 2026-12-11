@@ -33,9 +33,9 @@ CommandChangeLimit_AL3 = 0
 ; Ware Command Settings
 ;==================================================
 CommandWareNumber_AL0 = 0
-CommandWareNumber_AL1 = 0
-CommandWareNumber_AL2 = 0
-CommandWareNumber_AL3 = 0
+CommandWareNumber_AL1 = 3
+CommandWareNumber_AL2 = 3
+CommandWareNumber_AL3 = 3
 
 ;==================================================
 ; Reset Command Settings

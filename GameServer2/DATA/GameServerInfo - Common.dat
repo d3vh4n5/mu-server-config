@@ -191,9 +191,9 @@ ItemDropRate_AL3 = 60    ; VIP 3 = mismos beneficios que VIP 2 (acceso al client
 ;==================================================
 MoneyDropTime = 30
 MoneyAmountDropRate_AL0 = 50    ; jugadores normales
-MoneyAmountDropRate_AL1 = 60    ; VIP bajo
-MoneyAmountDropRate_AL2 = 70    ; VIP medio
-MoneyAmountDropRate_AL3 = 70    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
+MoneyAmountDropRate_AL1 = 50    ; VIP bajo
+MoneyAmountDropRate_AL2 = 46    ; VIP medio
+MoneyAmountDropRate_AL3 = 46    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
 
 ;==================================================
 ; Item Durability Settings
@@ -304,9 +304,9 @@ AddLuckSuccessRate1_AL2 = 35
 AddLuckSuccessRate1_AL3 = 35
 
 AddLuckSuccessRate2_AL0 = 20
-AddLuckSuccessRate2_AL1 = 25
-AddLuckSuccessRate2_AL2 = 30
-AddLuckSuccessRate2_AL3 = 30
+AddLuckSuccessRate2_AL1 = 20
+AddLuckSuccessRate2_AL2 = 20
+AddLuckSuccessRate2_AL3 = 20
 
 ;==================================================
 ; Fruit Settings

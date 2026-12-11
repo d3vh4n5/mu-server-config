@@ -51,4 +51,9 @@
 *             *           *              3              4              1              "Special\Chaos Castle 5"
 *             *           *              3              5              1              "Special\Chaos Castle 6"
 *             *           *              21             *              *              "Special\Golden Archer"
+*             *           *              20             *              1              "Special\Custom Arena 1"
+*             *           *              20             *              2              "Special\Custom Arena 2"
+*             *           *              20             *              3              "Special\Custom Arena 3"
+*             *           *              20             *              4              "Special\Custom Arena 4"
+*             *           *              20             *              5              "Special\Custom Arena 5"
 end

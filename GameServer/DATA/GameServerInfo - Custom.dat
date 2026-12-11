@@ -2,7 +2,7 @@
 ;==================================================
 ; Custom Arena Settings
 ;==================================================
-CustomArenaSwitch = 0
+CustomArenaSwitch = 1
 CustomArenaMapNumber = 40
 CustomArenaVictimScoreDecrease = 0
 CustomArenaKillerScoreIncrease = 1

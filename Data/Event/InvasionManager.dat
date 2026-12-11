@@ -71,6 +71,7 @@ end
    2            7       8           0
    2            8       8           0
    2            9       1           0
+   2            10      8           0
    3            0       0           0
    3            0       2           0
    3            0       3           0
@@ -99,6 +100,7 @@ end
    2            5       80             30            7           10            10            240         240         3               0       0           0           // Golden Dragon ~ Atlans ~ Golden Lizard King
    2            6       81             30            7           10            10            240         240         5               0       0           0           // Golden Dragon ~ Atlans ~ Golden Vepar
    2            7       82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos
+   2            10      82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos (extra)
    2            8       83             30            8           10            10            240         240         5               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Wheel
    3            0       135            30            0           148           47            164         65          1               0       0           0           // White Wizard ~ Lorencia ~ White wizard
    3            0       136            30            0           148           47            164         65          10              0       0           0           // White Wizard ~ Lorencia ~ Destructive ogre soldier

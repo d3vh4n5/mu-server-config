@@ -24,6 +24,18 @@ end
    273    5      30   92   30   92   -1   10 // Necron
    75     5      50   38   50   38   -1   10 // Great Drakan
    260    5      50   56   50   56   -1   10 // Death Angel
+   125    5      53   115  53   115  -1   10 // Elite Orc (King Orc BC6)
+   125    5      79   115  79   115  -1   10 // Elite Orc (King Orc BC6)
+   128    5      98   107  98   107  -1   10 // Spirit Beast BC6
+   128    5      81   102  81   102  -1   10 // Spirit Beast BC6
+   129    5      82   85   82   85   -1   10 // Spirit Knight BC6
+   129    5      98   85   98   85   -1   10 // Spirit Knight BC6
+   196    5      98   58   98   58   -1   10 // Schriker DS4
+   196    5      98   38   98   38   -1   10 // Schriker DS4
+   69     5      98   7    98   7    -1   10 // Alquamos
+   130    5      40   7    40   7    -1   5  // Spirit Sorcerer BC6 (mezcla)
+   129    5      40   7    40   7    -1   5  // Spirit Knight BC6 (mezcla)
+   130    5      63   31   63   31   -1   10 // Spirit Sorcerer BC6 (Magic Skeleton)
 end
 
 2

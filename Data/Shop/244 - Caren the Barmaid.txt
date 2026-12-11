@@ -20,4 +20,5 @@
    13,018      4           1            0             0            0           0           0           //Invisibility Cloak
    13,018      5           1            0             0            0           0           0           //Invisibility Cloak
    13,018      6           1            0             0            0           0           0           //Invisibility Cloak
+   13,018      7           1            0             0            0           0           0           //Invisibility Cloak
 end

@@ -17,7 +17,7 @@ end
    65     5      11   38   11   38   -1   10 // Elite Ogre
    137    5      11   56   11   56   -1   10 // Destructive Ogre Archer
    64     5      11   74   11   74   -1   10 // Ogre Archer
-   143    5      11   92   11   92   -1   10 // Blood Soldier
+   143    5      11   92   11   92   -1   6  // Magic Skeleton
    74     5      30   38   30   38   -1   10 // Alpha Crust
    71     5      30   56   30   56   -1   10 // Mega Crust
    88     5      30   74   30   74   -1   10 // Red Skeleton Knight

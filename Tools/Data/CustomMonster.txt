@@ -8,6 +8,8 @@
 // 302            2       1.95     "Monster\\"     "Monster03"    "Custom Golden Monster"
 // 303            3       1.00     "Player\\"      "Player"       "Custom NPC 2"
 // 304            4       1.00     "Player\\"      "Player"       "Custom Monster 2"
+// Type 3/4 (Player): ModelName = Wizard, Knight, Elf, Gladiator, Lord
+   300            3       1.00     "Player\\"      "Elf"          "Elf Buffer"
 end
 
 1
@@ -31,4 +33,10 @@ end
 // 304            5      05,005      13          1         1           // Custom Monster 2 Weapon 1
 // 304            6      06,014      13          1         1           // Custom Monster 2 Weapon 2
 // 304            7      12,004      13          0         0           // Custom Monster 2 Wings
+   300            0      07,024      13          0         0           // Elf Buffer Red Spirit Helm
+   300            1      08,024      13          0         0           // Elf Buffer Red Spirit Armor
+   300            2      09,024      13          0         0           // Elf Buffer Red Spirit Pants
+   300            3      10,024      13          0         0           // Elf Buffer Red Spirit Gloves
+   300            4      11,024      13          0         0           // Elf Buffer Red Spirit Boots
+   300            7      12,003      13          0         0           // Elf Buffer Wings of Spirits
 end

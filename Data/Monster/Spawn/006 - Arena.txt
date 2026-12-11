@@ -4,7 +4,7 @@
 // MonsterIndex   SpawnRadius   LocationX   LocationY   Direction
 // --------------------------------------------------------------
    200            6             63          160         1
-   236            0             61          136         3     // ElfBuffer (Data/Script/ElfBuffer.lua)
+   300            0             61          136         3     // ElfBuffer (Data/Script/ElfBuffer.lua)
 end
 
 1

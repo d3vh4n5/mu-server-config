@@ -1,27 +1,14 @@
 -- ElfBuffer: NPC elfa en Lorencia que da Greater Damage y Greater Defense
 -- a los personajes nuevos cuando le hablan.
 --
--- Cada NPC se spawnea en Data/Monster/Spawn/<mapa>.txt con la misma clase,
--- mapa y coordenadas que figuran en Npcs. Si se mueve uno, cambiar los dos.
+-- El NPC es la clase 300 (Elf Buffer): se define en Data/Monster/MonsterList.txt
+-- y se ubica en Data/Monster/Spawn/<mapa>.txt. Su aspecto en el cliente sale de
+-- Tools/Data/CustomMonster.txt (hay que regenerar ServerInfo.sse al cambiarlo).
 --
 -- Textos sin tildes ni enie: el cliente 99b no siempre las muestra bien.
 
 ElfBuffer = {
-	NpcClass = 236,          -- Golden Archer (modelo de elfa)
-
-	-- Una por entrada de ciudad. Las demas Golden Archer siguen normales.
-	Npcs = {
-		{ Map = MAP_LORENCIA, X = 132, Y = 92  },  -- entrada norte
-		{ Map = MAP_LORENCIA, X = 132, Y = 163 },  -- entrada sur
-		{ Map = MAP_LORENCIA, X = 99,  Y = 126 },  -- entrada oeste
-		{ Map = MAP_LORENCIA, X = 168, Y = 126 },  -- entrada este
-		{ Map = MAP_DEVIAS,   X = 172, Y = 40  },  -- entrada oeste
-		{ Map = MAP_DEVIAS,   X = 221, Y = 73  },  -- entrada sur
-		{ Map = MAP_NORIA,    X = 168, Y = 85  },  -- entrada noroeste
-		{ Map = MAP_NORIA,    X = 161, Y = 114 },  -- entrada oeste
-		{ Map = MAP_NORIA,    X = 203, Y = 128 },  -- entrada sureste
-		{ Map = MAP_ARENA,    X = 61,  Y = 136 },  -- Stadium, entrada norte
-	},
+	NpcClass = 300,          -- Elf Buffer
 
 	MaxLevel = 220,          -- nivel maximo para recibir el buff (0 = sin limite)
 	MaxReset = 10,           -- resets maximos (0 = solo personajes sin reset)
@@ -44,19 +31,7 @@ local EFFECT_GREATER_DEFENSE = 2
 
 local function IsElfBufferNpc(npcIndex)
 
-	if GetObjectClass(npcIndex) ~= ElfBuffer.NpcClass then
-		return false
-	end
-
-	local map, x, y = GetObjectMap(npcIndex), GetObjectMapX(npcIndex), GetObjectMapY(npcIndex)
-
-	for _, npc in ipairs(ElfBuffer.Npcs) do
-		if npc.Map == map and npc.X == x and npc.Y == y then
-			return true
-		end
-	end
-
-	return false
+	return GetObjectClass(npcIndex) == ElfBuffer.NpcClass
 
 end
 
@@ -74,7 +49,7 @@ function ElfBuffer_OnNpcTalk(aIndex,bIndex)
 	end
 
 	if not IsElfBufferNpc(npcIndex) then
-		return 0 -- otro NPC (incluido el Golden Archer original): comportamiento normal
+		return 0 -- otro NPC: comportamiento normal
 	end
 
 	if GetObjectReset(userIndex) > ElfBuffer.MaxReset

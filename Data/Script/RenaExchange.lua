@@ -4,8 +4,7 @@
 -- (tabla EventGoldenArcher) y nunca entrega premio. Este script reemplaza esa
 -- ventana: al hablarle, saca las Rena del inventario y paga zen por cada una.
 --
--- Solo atiende a los Golden Archer de la lista Npcs (las elfas de ElfBuffer
--- usan la misma clase 236 pero otras coordenadas y las atiende ElfBuffer.lua).
+-- Solo atiende a los Golden Archer de la lista Npcs.
 --
 -- Textos sin tildes ni enie: el cliente 99b no siempre las muestra bien.
 

@@ -35,7 +35,7 @@ end
    69     5      98   7    98   7    -1   10 // Alquamos
    130    5      40   7    40   7    -1   5  // Spirit Sorcerer BC6 (mezcla)
    129    5      40   7    40   7    -1   5  // Spirit Knight BC6 (mezcla)
-   130    5      63   31   63   31   -1   10 // Spirit Sorcerer BC6 (Magic Skeleton)
+   130    5      63   31   63   31   -1   6  // Spirit Sorcerer BC6 (Magic Skeleton)
 end
 
 2

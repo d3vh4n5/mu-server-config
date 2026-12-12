@@ -13,7 +13,6 @@
    14,018      1           1            0             0            0           0           0           //Devil's Key
    14,018      2           1            0             0            0           0           0           //Devil's Key
    13,029      0           1            0             0            0           0           0           //Armor of Guardsman
-   14,021      0           1            0             0            0           0           0           //Rena
    13,018      0           1            0             0            0           0           0           //Invisibility Cloak
    13,018      1           1            0             0            0           0           0           //Invisibility Cloak
    13,018      2           1            0             0            0           0           0           //Invisibility Cloak

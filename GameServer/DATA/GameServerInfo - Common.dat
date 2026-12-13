@@ -168,14 +168,14 @@ ExperienceMultiplierConstA = 10
 ExperienceMultiplierConstB = 100
 PetExperienceMultiplierConstA = 100
 PetExperienceRateDivisor = 10
-AddExperienceRate_AL0 = 100
-AddExperienceRate_AL1 = 120
-AddExperienceRate_AL2 = 200
-AddExperienceRate_AL3 = 200
-AddEventExperienceRate_AL0 = 100
-AddEventExperienceRate_AL1 = 120
-AddEventExperienceRate_AL2 = 200
-AddEventExperienceRate_AL3 = 200
+AddExperienceRate_AL0 = 80
+AddExperienceRate_AL1 = 96
+AddExperienceRate_AL2 = 160
+AddExperienceRate_AL3 = 160
+AddEventExperienceRate_AL0 = 80
+AddEventExperienceRate_AL1 = 96
+AddEventExperienceRate_AL2 = 160
+AddEventExperienceRate_AL3 = 160
 
 ;==================================================
 ; Item Drop Settings

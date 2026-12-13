@@ -69,12 +69,12 @@ end
 // MonsterIndex   SpawnRadius   RangeStartX   RangeStartY   RangeEndX   RangeEndY   Direction   MaxSpawnCount
 // ----------------------------------------------------------------------------------------------------------
 // Spots
-   14             3             108           234           108         234         *           8  // Skeleton
-   17             3             229           117           229         217         *           8  // Cylops
-   17             3             229           107           229         217         *           8  // Cylops
-   8              3             22            94            22          94          *           8  // Poison Bull Fighter
-   9              3             8             60            8           60          *           8  // Thunder Lich
-   10             3             10            100           10          100          *          8  // Dark Knight 
+   14             3             108           234           108         234         *           5  // Skeleton
+   17             3             229           117           229         217         *           5  // Cylops
+   17             3             229           107           229         217         *           5  // Cylops
+   8              3             22            94            22          94          *           5  // Poison Bull Fighter
+   9              3             8             60            8           60          *           5  // Thunder Lich
+   10             3             10            100           10          100          *          5  // Dark Knight 
 end
 
 2

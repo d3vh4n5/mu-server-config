@@ -10,29 +10,27 @@ end
 1
 // ----------------------------------------------------------------------------------------------------------
 // Index  Radio  X1   Y1   X2   Y2   Dir  Cant
-   87     5      67   70   67   74   -1   10 // Giant Ogre
-   87     5      67   80   67   80   -1   10 // Giant Ogre
-   62     5      47   86   50   92   -1   10 // Mutant
-   62     5      47   75   50   75   -1   10 // Mutant
-   65     5      11   38   11   38   -1   10 // Elite Ogre
-   137    5      11   56   11   56   -1   10 // Destructive Ogre Archer
-   64     5      11   74   11   74   -1   10 // Ogre Archer
+   87     5      67   70   67   74   -1   6  // Giant Ogre
+   87     5      67   80   67   80   -1   6  // Giant Ogre
+   62     5      47   86   50   92   -1   6  // Mutant
+   62     5      47   75   50   75   -1   6  // Mutant
+   65     5      11   38   11   38   -1   6  // Elite Ogre
+   137    5      11   56   11   56   -1   6  // Destructive Ogre Archer
+   64     5      11   74   11   74   -1   6  // Ogre Archer
    143    5      11   92   11   92   -1   6  // Magic Skeleton
-   74     5      30   38   30   38   -1   10 // Alpha Crust
-   71     5      30   56   30   56   -1   10 // Mega Crust
-   88     5      30   74   30   74   -1   10 // Red Skeleton Knight
-   273    5      30   92   30   92   -1   10 // Necron
-   75     5      50   38   50   38   -1   10 // Great Drakan
-   260    5      50   56   50   56   -1   10 // Death Angel
-   125    5      53   115  53   115  -1   10 // Elite Orc (King Orc BC6)
-   125    5      79   115  79   115  -1   10 // Elite Orc (King Orc BC6)
-   128    5      98   107  98   107  -1   10 // Spirit Beast BC6
-   128    5      81   102  81   102  -1   10 // Spirit Beast BC6
-   129    5      82   85   82   85   -1   10 // Spirit Knight BC6
-   129    5      98   85   98   85   -1   10 // Spirit Knight BC6
-   196    5      98   58   98   58   -1   10 // Schriker DS4
-   196    5      98   38   98   38   -1   10 // Schriker DS4
-   69     5      98   7    98   7    -1   10 // Alquamos
+   74     5      30   38   30   38   -1   6  // Alpha Crust
+   71     5      30   56   30   56   -1   6  // Mega Crust
+   88     5      30   74   30   74   -1   6  // Red Skeleton Knight
+   273    5      30   92   30   92   -1   6  // Necron
+   75     5      50   38   50   38   -1   6  // Great Drakan
+   260    5      50   56   50   56   -1   6  // Death Angel
+   125    5      53   115  53   115  -1   6  // Elite Orc (King Orc BC6)
+   125    5      79   115  79   115  -1   6  // Elite Orc (King Orc BC6)
+   128    5      98   107  98   107  -1   6  // Spirit Beast BC6
+   129    5      98   85   98   85   -1   6  // Spirit Knight BC6
+   196    5      98   58   98   58   -1   6  // Schriker DS4
+   196    5      98   38   98   38   -1   6  // Schriker DS4
+   69     5      98   7    98   7    -1   6  // Alquamos
    130    5      40   7    40   7    -1   5  // Spirit Sorcerer BC6 (mezcla)
    129    5      40   7    40   7    -1   5  // Spirit Knight BC6 (mezcla)
    130    5      63   31   63   31   -1   6  // Spirit Sorcerer BC6 (Magic Skeleton)

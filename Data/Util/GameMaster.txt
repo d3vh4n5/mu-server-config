@@ -5,4 +5,5 @@
    "MackAdmin" "Kingpin"   32
    "HansAdmin" "Eva"       32
    "dekijas"   "Bullseye"  32
+   "caladmin"  "Thalamus"  32
 end

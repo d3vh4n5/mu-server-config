@@ -12,13 +12,16 @@
    14,017      2           1            0             0            0           0           0           //Devil's Eye
    14,018      1           1            0             0            0           0           0           //Devil's Key
    14,018      2           1            0             0            0           0           0           //Devil's Key
+   14,019      1           1            0             0            0           0           0           //Devil's Invitation 1
+   14,019      2           1            0             0            0           0           0           //Devil's Invitation 2
+   14,019      3           1            0             0            0           0           0           //Devil's Invitation 3
+   14,019      4           1            0             0            0           0           0           //Devil's Invitation 4
    13,029      0           1            0             0            0           0           0           //Armor of Guardsman
-   13,018      0           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      1           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      2           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      3           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      4           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      5           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      6           1            0             0            0           0           0           //Invisibility Cloak
-   13,018      7           1            0             0            0           0           0           //Invisibility Cloak
+   13,018      1           1            0             0            0           0           0           //Invisibility Cloak 1
+   13,018      2           1            0             0            0           0           0           //Invisibility Cloak 2
+   13,018      3           1            0             0            0           0           0           //Invisibility Cloak 3
+   13,018      4           1            0             0            0           0           0           //Invisibility Cloak 4
+   13,018      5           1            0             0            0           0           0           //Invisibility Cloak 5
+   13,018      6           1            0             0            0           0           0           //Invisibility Cloak 6
+   13,018      7           1            0             0            0           0           0           //Invisibility Cloak 7
 end

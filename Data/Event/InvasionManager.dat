@@ -42,6 +42,42 @@
    3            *           *            *          *          12          50          0
    3            *           *            *          *          16          50          0
    3            *           *            *          *          20          50          0
+   4            *           *            *          *          0           25          0
+   4            *           *            *          *          2           25          0
+   4            *           *            *          *          4           25          0
+   4            *           *            *          *          6           25          0
+   4            *           *            *          *          8           25          0
+   4            *           *            *          *          10          25          0
+   4            *           *            *          *          12          25          0
+   4            *           *            *          *          14          25          0
+   4            *           *            *          *          16          25          0
+   4            *           *            *          *          18          25          0
+   4            *           *            *          *          20          25          0
+   4            *           *            *          *          22          25          0
+   5            *           *            *          *          0           25          0
+   5            *           *            *          *          2           25          0
+   5            *           *            *          *          4           25          0
+   5            *           *            *          *          6           25          0
+   5            *           *            *          *          8           25          0
+   5            *           *            *          *          10          25          0
+   5            *           *            *          *          12          25          0
+   5            *           *            *          *          14          25          0
+   5            *           *            *          *          16          25          0
+   5            *           *            *          *          18          25          0
+   5            *           *            *          *          20          25          0
+   5            *           *            *          *          22          25          0
+   6            *           *            *          *          0           25          0
+   6            *           *            *          *          2           25          0
+   6            *           *            *          *          4           25          0
+   6            *           *            *          *          6           25          0
+   6            *           *            *          *          8           25          0
+   6            *           *            *          *          10          25          0
+   6            *           *            *          *          12          25          0
+   6            *           *            *          *          14          25          0
+   6            *           *            *          *          16          25          0
+   6            *           *            *          *          18          25          0
+   6            *           *            *          *          20          25          0
+   6            *           *            *          *          22          25          0
 end
 
 1
@@ -51,8 +87,11 @@ end
 // -------------------------------------------------------------------------------------------------------------------------
    0            580              *                55                 590                 600            0            // Skeleton King
    1            581              *                42                 591                 600            1            // Red Dragon
-   2            582              *                79                 592                 600            3            // Golden Dragon
+   2            582              *                79                 592                 600            3            // Golden Budge + Goblin + Derkon
    3            583              *                135                593                 600            0            // White Wizard
+   4            *                *                53                 589                 600            3            // Golden Soldier + Titan
+   5            *                *                80                 598                 600            3            // Golden Vepar + Lizard King
+   6            *                *                82                 599                 600            3            // Golden Wheel + Tantalos
 end
 
 2
@@ -66,18 +105,18 @@ end
    1            0       2           0
    1            0       3           0
    2            0       0           0
-   2            1       2           0
-   2            2       2           0
+   4            1       2           0
+   4            2       2           0
    2            3       3           0
    2            4       0           0
    2            4       2           0
    2            4       3           0
-   2            5       7           0
-   2            6       7           0
-   2            7       8           0
-   2            8       8           0
+   5            5       7           0
+   5            6       7           0
+   6            7       8           0
+   6            8       8           0
    2            9       1           0
-   2            10      8           0
+   6            10      8           0
    3            0       0           0
    3            0       2           0
    3            0       3           0
@@ -97,17 +136,17 @@ end
    1            0       42             30            3           10            10            240         240         1               0       0           0           // Red Dragon ~ Noria ~ Red Dragon
    2            0       43             30            0           10            10            240         240         6               0       0           0           // Golden Dragon ~ Lorencia ~ Golden Budge Dragon
    2            0       79             30            0           10            10            240         240         5               0       0           0           // Golden Dragon ~ Lorencia ~ Golden Derkon
-   2            1       53             30            2           10            10            240         240         6               0       0           0           // Golden Dragon ~ Devias ~ Golden Titan
-   2            2       54             30            2           10            10            240         240         6               0       0           0           // Golden Dragon ~ Devias ~ Golden Soldier
+   4            1       53             30            2           10            10            240         240         6               0       0           0           // Golden Dragon ~ Devias ~ Golden Titan
+   4            2       54             30            2           10            10            240         240         6               0       0           0           // Golden Dragon ~ Devias ~ Golden Soldier
    2            3       78             30            3           10            10            240         240         7               0       0           0           // Golden Dragon ~ Noria ~ Golden Goblin
    2            4       79             30            0           10            10            240         240         1               0       0           0           // Golden Dragon ~ Lorencia ~ Golden Derkon
    2            4       79             30            2           10            10            240         240         1               0       0           0           // Golden Dragon ~ Devias ~ Golden Derkon
    2            4       79             30            3           10            10            240         240         1               0       0           0           // Golden Dragon ~ Noria ~ Golden Derkon
-   2            5       80             30            7           10            10            240         240         6               0       0           0           // Golden Dragon ~ Atlans ~ Golden Lizard King
-   2            6       81             30            7           10            10            240         240         6               0       0           0           // Golden Dragon ~ Atlans ~ Golden Vepar
-   2            7       82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos
-   2            10      82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos (extra)
-   2            8       83             30            8           10            10            240         240         6               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Wheel
+   5            5       80             30            7           10            10            240         240         6               0       0           0           // Golden Dragon ~ Atlans ~ Golden Lizard King
+   5            6       81             30            7           10            10            240         240         6               0       0           0           // Golden Dragon ~ Atlans ~ Golden Vepar
+   6            7       82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos
+   6            10      82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos (extra)
+   6            8       83             30            8           10            10            240         240         6               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Wheel
    3            0       135            30            0           148           47            164         65          1               0       0           0           // White Wizard ~ Lorencia ~ White wizard
    3            0       136            30            0           148           47            164         65          10              0       0           0           // White Wizard ~ Lorencia ~ Destructive ogre soldier
    3            0       137            30            0           148           47            164         65          10              0       0           0           // White Wizard ~ Lorencia ~ Destructive ogre archer

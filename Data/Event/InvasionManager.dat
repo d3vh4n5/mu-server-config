@@ -87,7 +87,7 @@ end
 // -------------------------------------------------------------------------------------------------------------------------
    0            580              *                55                 590                 600            0            // Skeleton King
    1            581              *                42                 591                 600            1            // Red Dragon
-   2            582              *                79                 592                 600            3            // Golden Budge + Goblin + Derkon
+   2            582              604              79                 592                 600            3            // Golden Budge + Goblin + Derkon
    3            583              *                135                593                 600            0            // White Wizard
    4            *                *                53                 589                 600            3            // Golden Soldier + Titan
    5            *                *                80                 598                 600            3            // Golden Vepar + Lizard King

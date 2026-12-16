@@ -78,10 +78,6 @@
    6            *           *            *          *          18          25          0
    6            *           *            *          *          20          25          0
    6            *           *            *          *          22          25          0
-   2            *           *            *          *          17          40          0
-   4            *           *            *          *          17          40          0
-   5            *           *            *          *          17          40          0
-   6            *           *            *          *          17          40          0
 end
 
 1
@@ -94,7 +90,7 @@ end
    2            582              604              79                 592                 600            3            // Golden Invasion
    3            583              *                135                593                 600            0            // White Wizard
    4            *                *                53                 589                 600            3            // Golden Invasion
-   5            *                *                80                 598                 600            3            // Golden Invasion
+   5            *                *                80                 598                 600            0            // Golden Invasion
    6            *                *                82                 599                 600            3            // Golden Invasion
 end
 
@@ -145,7 +141,7 @@ end
    2            3       78             30            3           10            10            240         240         7               0       0           0           // Golden Dragon ~ Noria ~ Golden Goblin
    2            4       79             30            0           10            10            240         240         1               0       0           0           // Golden Dragon ~ Lorencia ~ Golden Derkon
    2            4       79             30            2           10            10            240         240         1               0       0           0           // Golden Dragon ~ Devias ~ Golden Derkon
-   2            4       79             30            3           10            10            240         240         1               0       0           0           // Golden Dragon ~ Noria ~ Golden Derkon
+   2            4       79             30            3           10            10            240         240         4               0       0           0           // Golden Dragon ~ Noria ~ Golden Derkon
    5            5       80             30            7           10            10            240         240         6               0       0           0           // Golden Dragon ~ Atlans ~ Golden Lizard King
    5            6       81             30            7           10            10            240         240         6               0       0           0           // Golden Dragon ~ Atlans ~ Golden Vepar
    6            7       82             30            8           10            10            240         240         3               0       0           0           // Golden Dragon ~ Tarkan ~ Golden Tantalos

@@ -78,6 +78,10 @@
    6            *           *            *          *          18          25          0
    6            *           *            *          *          20          25          0
    6            *           *            *          *          22          25          0
+   2            *           *            *          *          17          40          0
+   4            *           *            *          *          17          40          0
+   5            *           *            *          *          17          40          0
+   6            *           *            *          *          17          40          0
 end
 
 1
@@ -87,11 +91,11 @@ end
 // -------------------------------------------------------------------------------------------------------------------------
    0            580              *                55                 590                 600            0            // Skeleton King
    1            581              *                42                 591                 600            1            // Red Dragon
-   2            582              604              79                 592                 600            3            // Golden Budge + Goblin + Derkon
+   2            582              604              79                 592                 600            3            // Golden Invasion
    3            583              *                135                593                 600            0            // White Wizard
-   4            *                *                53                 589                 600            3            // Golden Soldier + Titan
-   5            *                *                80                 598                 600            3            // Golden Vepar + Lizard King
-   6            *                *                82                 599                 600            3            // Golden Wheel + Tantalos
+   4            *                *                53                 589                 600            3            // Golden Invasion
+   5            *                *                80                 598                 600            3            // Golden Invasion
+   6            *                *                82                 599                 600            3            // Golden Invasion
 end
 
 2

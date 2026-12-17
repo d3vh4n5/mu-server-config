@@ -10,15 +10,15 @@
 ElfBuffer = {
 	NpcClass = 300,          -- Elf Buffer
 
-	MaxLevel = 220,          -- nivel maximo para recibir el buff (0 = sin limite)
-	MaxReset = 10,           -- resets maximos (0 = solo personajes sin reset)
+	MaxLevel = 400,          -- nivel maximo para recibir el buff (0 = sin limite)
+	MaxReset = 40,           -- resets maximos (0 = solo personajes sin reset)
 	Price    = 0,            -- zen que cobra (0 = gratis)
 
 	Duration = 1800,         -- segundos (1800 = 30 minutos)
 
 	-- Formula del Elf Soldier: crece con el nivel del jugador.
-	-- Danio   = DamageBase  + nivel / DamagePerLevel   (nivel 1: 45, nivel 220: 118)
-	-- Defensa = DefenseBase + nivel / DefensePerLevel  (nivel 1: 50, nivel 220: 94)
+	-- Danio   = DamageBase  + nivel / DamagePerLevel   (nivel 1: 45, nivel 400: 178)
+	-- Defensa = DefenseBase + nivel / DefensePerLevel  (nivel 1: 50, nivel 400: 130)
 	DamageBase      = 45,    -- Greater Damage: suma al danio fisico, magico y curse
 	DamagePerLevel  = 3,
 	DefenseBase     = 50,    -- Greater Defense: suma a la defensa

@@ -1,6 +1,8 @@
 // -------------------------------------------------------------------------------------------------------------------------------------------------
 // Message                                                            Type   Count   Opacity   Delay   ColorR   ColorG   ColorB   Speed   RepeatTime
 // -------------------------------------------------------------------------------------------------------------------------------------------------
-   "Bienvenidos a Mu Campana"                                          0      0       0         0       255     255      0        0       60
-   "Visita nuestra Web: www.mucampana.com"                             0      0       0         0       0       255      255      0       90
+   "Bienvenidos a Mu Campana"                                          0      0       0         0       255     255      0        0       90
+   "Visita nuestra Web: www.mucampana.com"                             0      0       0         0       0       255      255      0       120
+   "Para reportes enviar un ticket via web"                            0      0       0         0       0       255      255      0       120
+   "Sumate a nuestro canal de Discord"                                 0      0       0         0       0       255      255      0       120
 end

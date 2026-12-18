@@ -87,11 +87,11 @@ end
 // -------------------------------------------------------------------------------------------------------------------------
    0            580              *                55                 590                 600            0            // Skeleton King
    1            581              *                42                 591                 600            1            // Red Dragon
-   2            582              604              79                 592                 600            3            // Golden Invasion
+   2            582              604              79                 592                 1200           3            // Golden Invasion
    3            583              *                135                593                 600            0            // White Wizard
-   4            *                *                53                 589                 600            3            // Golden Invasion
-   5            *                *                80                 598                 600            0            // Golden Invasion
-   6            *                *                82                 599                 600            3            // Golden Invasion
+   4            *                *                53                 589                 1200           3            // Golden Invasion
+   5            *                *                80                 598                 1200           0            // Golden Invasion
+   6            *                *                82                 599                 1200           3            // Golden Invasion
 end
 
 2

@@ -508,6 +508,11 @@
    797     "Doesnt have space on inventory"
    798     "Combination failed"   
    799     "Combination successful"
+   800     "Necesitas un Armor of Guardsman para entrar al Chaos Castle"
+   801     "No podes entrar al Chaos Castle estando en party"
+   802     "No podes entrar al Chaos Castle durante una guerra de guild"
+   803     "No podes entrar al Chaos Castle durante un duelo"
+   804     "Cerra tu tienda personal para entrar al Chaos Castle"
    805     "Good luck!"
    806     "[%s] %s combined the item [%s]"
 end

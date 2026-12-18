@@ -95,7 +95,7 @@ MonsterGetTopHitDamageUserMaxTime = 30
 ;==================================================
 ; PK Settings
 ;==================================================
-NonPK = 0
+NonPK = 1
 PKLimitFree = 0
 PKLimitShop = 1
 PKLimitMove = 1

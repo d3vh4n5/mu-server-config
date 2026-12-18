@@ -3,6 +3,7 @@
 ; Character Damage Rate Settings
 ;==================================================
 DuelDamageRate = 60
+CustomArenaDamageRate = 60
 ChaosCastleDamageRate = 50
 GeneralDamageRatePvP = 100
 GeneralDamageRatePvM = 100

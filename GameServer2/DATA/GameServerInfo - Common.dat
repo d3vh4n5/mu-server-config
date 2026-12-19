@@ -170,12 +170,12 @@ PetExperienceMultiplierConstA = 100
 PetExperienceRateDivisor = 10
 AddExperienceRate_AL0 = 80
 AddExperienceRate_AL1 = 96
-AddExperienceRate_AL2 = 104
-AddExperienceRate_AL3 = 104
+AddExperienceRate_AL2 = 160
+AddExperienceRate_AL3 = 160
 AddEventExperienceRate_AL0 = 80
 AddEventExperienceRate_AL1 = 96
-AddEventExperienceRate_AL2 = 104
-AddEventExperienceRate_AL3 = 104
+AddEventExperienceRate_AL2 = 160
+AddEventExperienceRate_AL3 = 160
 
 ;==================================================
 ; Item Drop Settings
@@ -192,8 +192,8 @@ ItemDropRate_AL3 = 60    ; VIP 3 = mismos beneficios que VIP 2 (acceso al client
 MoneyDropTime = 30
 MoneyAmountDropRate_AL0 = 50    ; jugadores normales
 MoneyAmountDropRate_AL1 = 50    ; VIP bajo
-MoneyAmountDropRate_AL2 = 46    ; VIP medio
-MoneyAmountDropRate_AL3 = 46    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
+MoneyAmountDropRate_AL2 = 30    ; VIP medio
+MoneyAmountDropRate_AL3 = 30    ; VIP 3 = mismos beneficios que VIP 2 (acceso al cliente web)
 
 ;==================================================
 ; Item Durability Settings

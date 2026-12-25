@@ -50,12 +50,12 @@ WriteScriptLog = 1
 ;==================================================
 ; Hack Settings
 ;==================================================
-CheckSpeedHack = 1
+CheckSpeedHack = 0
 CheckSpeedHackTolerance = 50
 CheckPhysiSpeed = 0
 CheckMagicSpeed = 0
 CheckSpeedHackAction = 0
-CheckLatencyHack = 1
+CheckLatencyHack = 0
 CheckLatencyHackTolerance = 5000
 CheckLatencyHackAction = 0
 CheckAutoPotionHack = 0
